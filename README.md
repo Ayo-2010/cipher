@@ -4,6 +4,14 @@ A local cryptography workbench for five classical ciphers, live analysis and lan
 
 **Live demo:** https://ayo-2010.github.io/cipher/
 
+## Screenshots
+
+### Homepage
+![Homepage](./assets/screenshots/homepage.png)
+
+### Mobile view
+![Mobile view](./assets/screenshots/mobile.png)
+
 ## Features
 
 - Caesar, Vigenère, Atbash, Rail Fence and Playfair ciphers
